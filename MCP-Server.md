@@ -34,7 +34,7 @@ claude mcp add advanced-chemistry -- node /absolute/path/to/Advanced-Chemistry/m
 | Tool | Arguments | Returns |
 |---|---|---|
 | `list_contents` | `with_sections` | Every chapter and appendix with its id, title and section headings |
-| `read_part` | `id` (`"5"`, `"A"`), optional `section` (`"5.3"` or a title word) | Markdown of a whole part or one section |
+| `read_part` | `id` (`"5"`, `"S6"`, `"A"`), optional `section` (`"5.3"` or a title word) | Markdown of a whole part or one section |
 | `search_book` | `query`, `regex`, `parts`, `context`, `max_results` | Matching lines with chapter, section, file and line number |
 | `list_figures` | optional `id` | Figure paths and captions |
 | `get_figure` | `path` | The figure as an image |

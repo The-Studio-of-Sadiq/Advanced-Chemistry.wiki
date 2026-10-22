@@ -10,9 +10,10 @@
 
 | | |
 |---|---|
-| **Chapters** | 23, in three parts (quantum structure → chemical behaviour → case studies) |
+| **Core chapters** | 23, in three parts (quantum structure → chemical behaviour → case studies) |
+| **Specializations** | 14 chapters (S1–S14), one per branch of chemistry: organic to nuclear, including extended chapters on electrochemistry, solid-state chemistry, crystallography and nanochemistry |
 | **Appendices** | 5 reference appendices: mathematics, quantum mechanics, group theory, constants, computation |
-| **Figures** | 136, each computed from the physics in the text by a reproducible Python script |
+| **Figures** | 249, each computed from the physics in the text by a reproducible Python script |
 | **Formats** | Markdown with LaTeX math (reads on GitHub and in Obsidian) and a typeset [PDF](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/pdf/Advanced-Chemistry.pdf) |
 | **Tooling** | One-command PDF build, and an MCP server for reading and searching the book with an AI client |
 | **License** | MIT |
@@ -29,7 +30,7 @@
 
 1. [[Home]]
 2. [[About the Book]]: the philosophy, the method and the four status labels
-3. [[Chapter Guide]]: every chapter and appendix with its driving question
+3. [[Chapter Guide]]: every chapter, specialization and appendix with its driving question
 4. [[Figures]]: how the 136 figures are made, plus a gallery
 5. [[Building the PDF]]: the KaTeX + Chrome pipeline
 6. [[MCP Server]]: tools, resources, prompts and setup

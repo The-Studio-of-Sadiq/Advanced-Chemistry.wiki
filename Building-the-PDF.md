@@ -1,6 +1,6 @@
 # Building the PDF
 
-A prebuilt copy is in the repo at [`pdf/Advanced-Chemistry.pdf`](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/pdf/Advanced-Chemistry.pdf). It is A4, about 545 pages, with clickable contents and PDF bookmarks.
+A prebuilt copy is in the repo at [`pdf/Advanced-Chemistry.pdf`](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/pdf/Advanced-Chemistry.pdf). It is A4, about 920 pages (core, specializations and appendices), with clickable contents and PDF bookmarks.
 
 ## Requirements
 
@@ -19,7 +19,7 @@ node scripts/build-pdf.mjs --parts 13 --out ch13.pdf   # custom output path
 node scripts/build-pdf.mjs --html                      # also keep the intermediate HTML
 ```
 
-Parts are chapter numbers (`1`–`23`) or appendix letters (`A`–`E`).
+Parts are chapter numbers (`1`–`23`), specializations (`S1`–`S14`) or appendix letters (`A`–`E`). The full book takes a few minutes to print.
 
 ## How it works
 

@@ -1,6 +1,6 @@
 # Figures
 
-The book has **136 figures**. None are decorative clip-art. Each is computed from the equations and data in the text: wavefunctions from Hermite polynomials, spectra from the derived line positions, and Hartree–Fock and full-CI results from a small Gaussian-integral code.
+The book has **249 figures**. None are decorative clip-art. Each is computed from the equations and data in the text: wavefunctions from Hermite polynomials, spectra from the derived line positions, and Hartree–Fock and full-CI results from a small Gaussian-integral code.
 
 ## How they are made
 
@@ -9,8 +9,10 @@ figures/
 ├── scripts/
 │   ├── figstyle.py      # shared style: palette, fonts, sizes, save()
 │   ├── ch01.py … ch23.py
+│   ├── spec01.py … spec14.py
 │   └── appA.py … appE.py
 ├── ch01/ … ch23/        # generated PNGs (200 dpi)
+├── spec01/ … spec14/
 └── appA/ … appE/
 ```
 

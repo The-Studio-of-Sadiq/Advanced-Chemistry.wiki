@@ -40,6 +40,27 @@ Each chapter starts from a question that its simpler predecessor could not answe
 | 22 | [The Unified Picture](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Chapters/CHAPTER%2022.md) | Traces the chain from quantum mechanics to chemical behaviour, with a status ledger for the whole book |
 | 23 | [From the Unified Framework to the Chemical Sciences](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Chapters/CHAPTER%2023.md) | Inorganic, electrochemistry, materials, phase behaviour, nuclear chemistry |
 
+## Specializations: from the core to each branch of chemistry
+
+These are in the [`Specialization/`](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/tree/main/Specialization) folder. Each chapter explains **why** its field exists as a separate discipline, **how** the field's working equations grow out of the core, and **what** the field studies. The four *extended* chapters cover fields the core touches only briefly.
+
+| # | Chapter | Highlights |
+|---|---|---|
+| S1 | [Organic Chemistry](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S1-Organic-Chemistry.md) | Why carbon frameworks persist kinetically; conformational analysis, NMR, linear free-energy relationships, stereoselectivity and synthesis |
+| S2 | [Inorganic and Coordination Chemistry](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S2-Inorganic-and-Coordination-Chemistry.md) | The core applied to the whole periodic table: ligand fields and Tanabe–Sugano diagrams, main-group, organometallic, bioinorganic, f-elements |
+| S3 | [Physical Chemistry](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S3-Physical-Chemistry.md) | Beyond the core: real gases, solutions, surfaces and adsorption, unimolecular rate theory, Kramers, Brownian motion, ultrafast spectroscopy |
+| S4 | [Theoretical and Computational Chemistry](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S4-Theoretical-and-Computational-Chemistry.md) | Multireference methods, conical intersections, surface hopping, molecular dynamics, free-energy methods, linear scaling, quantum Monte Carlo |
+| S5 | [Analytical Chemistry](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S5-Analytical-Chemistry.md) | Analysis as inverse spectroscopy: photometric error, detection limits, atomic emission, signal averaging, mass spectrometry, chromatography |
+| S6 | [Electrochemistry (extended)](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S6-Electrochemistry.md) | Debye–Hückel, the double layer, Butler–Volmer and Marcus–Hush–Chidsey, transport, simulated cyclic voltammetry, impedance, batteries, electrocatalysis, Pourbaix, photoelectrochemistry |
+| S7 | [Solid-State Chemistry (extended)](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S7-Solid-State-Chemistry.md) | Lattice energies, tight-binding and nearly-free-electron bands, carriers and p–n junctions, Peierls, phonons, defects, ionic conduction, magnetism |
+| S8 | [Crystallography (extended)](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S8-Crystallography.md) | Bravais lattices, point and space groups, reciprocal lattice and Ewald sphere, structure factors, the phase problem, powder/Rietveld, neutrons, structure types, quasicrystals |
+| S9 | [Materials and Polymer Chemistry](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S9-Materials-and-Polymer-Chemistry.md) | Chain-length distributions, ceiling temperature, chain statistics, rubber elasticity, Flory–Huggins, copolymers, glass transition, functional materials |
+| S10 | [Nanochemistry (extended)](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S10-Nanochemistry.md) | Surface fraction, confinement and the Brus equation, jellium shells, melting depression, nucleation and size focusing, DLVO, plasmonics, graphene and nanotubes |
+| S11 | [Biochemistry and Chemical Biology](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S11-Biochemistry-and-Chemical-Biology.md) | Cooperative O₂ binding, protein stability, enzyme kinetics and inhibition, pH–rate profiles, biological electron transfer, FRET, DNA melting |
+| S12 | [Environmental and Atmospheric Chemistry](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S12-Environmental-and-Atmospheric-Chemistry.md) | Atmospheric structure, greenhouse effect, Chapman ozone, lifetimes, carbonate chemistry and ocean acidification, cloud droplets, fugacity models |
+| S13 | [Industrial and Process Chemistry](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S13-Industrial-and-Process-Chemistry.md) | Haber–Bosch done properly, surface kinetics, reactor design, thermal runaway, contact process, catalyst pellets, distillation, Fischer–Tropsch |
+| S14 | [Nuclear and Radiochemistry](https://github.com/The-Studio-of-Sadiq/Advanced-Chemistry/blob/main/Specialization/S14-Nuclear-and-Radiochemistry.md) | Valley of stability, shell model, decay chains, alpha tunnelling, beta spectra, Mössbauer spectroscopy, activation analysis |
+
 ## Appendices
 
 | | Appendix | Contents |
